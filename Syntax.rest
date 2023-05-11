@@ -41,12 +41,21 @@ C#: ``int conan = 40;``
 
 
 
-| float     | ``A brave Hero emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5``              | ``legolas = 10.5`` | ``float legolas = 10.5;`` |
-| float     | ``A powerful hero came forth called philipp. The hero operates a powerful Crossbow, brewed with the force of 23.2`` | ``philipp = 23.2`` | ``float philipp = 23.2;`` |
+**Example - Float**
+
+
+DnD++: ``A brave Hero emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5``
+
+Python: ``legolas = 10.5`` 
+
+C#: ``float legolas = 10.5;``
+
+
+DnD++: ``A powerful hero came forth called philipp. The hero operates a powerful Crossbow, brewed with the force of 23.2``
+
+Python: ``philipp = 23.2``
+
+C#: ``float philipp = 23.2;``
 
 
 
-
-Example of the variable definition which equals int x = 10 in c++
-
-`In the realm of Variables, a legendary hero was born called x. The hero wields a mighty Sword, forged with the power of 10`
