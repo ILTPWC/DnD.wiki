@@ -3,7 +3,10 @@ Comments
 
 Every word that isn't a token will be treated as a comment regardless of the position within the code.
 
-`This is an adventure called the great code and the little comment. In the realm of Variables, a legendary hero was born called x. The hero wields a mighty Sword, forged with the power of 10`
+**Example:**
+
+``This is an adventure called the great code and the little comment. In the realm of Variables, a legendary hero was born called x. The hero wields a mighty Sword, forged with the power of 10``
+
 
 
 Variables
@@ -13,10 +16,33 @@ Start a variable declaration with the keyword ``hero`` followed by ``called`` an
 
 - **Integer** is defined by a fantasy melee weapon as a keyword: ``sword``, ``axe``, ``club``, ``dagger`` and ``mace``. If you want to define the variable after declaration you need to add the keyword ``forged``, ``carved`` or ``crafted`` followed by a whole number.
 - **Float** is defined by a fantasy range weapon as a keyword: ``bow``, ``sling``, ``dart`` and ``crossbow`` followed by a floating point number.
-- **String** is defined by a 
 
-To assign a value to the variable directly after declaration use the keyword ``forged``, ``carved``, ``mixed``, ``brewed`` or ``crafted`` followed by the value.
+To assign a value to float or integer variable directly after declaration use the keyword ``forged``, ``carved``, ``mixed``, ``brewed`` or ``crafted`` followed by the value.
 
+- **String** is defined by the keyword ``sang``, ``composed``, ``whispered``, ``inscribed``, ``penned`` followed by the *value* in Quotation Marks
+- **Boolean** is defined by the keyword ``swore``, ``named``, ``invoked``, ``followed`` and the keyword ``truth`` or ``falsehood`` to assign the *value*.
+
+**Examples:**
+
++------------+------------+-------------------+---------------+
+| Data Type  |  Example   | Python Equivalent | C# Equivalent |
++============+============+===================+===============+
+| integer | ``A legendary hero called nadja was born. nadja wields a mighty Sword, forged with the power of 10`` | nadja = 10| int nadja = 10; |
++------------+------------+-------------------+---------------+
+| integer | ``A hero appears called conan. The hero wields a powerful club crafted with the might of 40`` | conan = 40 | int conan= 40 |
++------------+------------+-------------------+---------------+
+| float | ``A brave Hero emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5`` |  | |
++------------+------------+-------------------+---------------+
+| float | ``A powerful hero came forth called philipp. The hero operates a powerful Crossbow, brewed with the force of 40.2.`` |  | |
++------------+------------+-------------------+---------------+
+| bool | ```` |  | |
++------------+------------+-------------------+---------------+
+| bool | ```` |  | |
++------------+------------+-------------------+---------------+
+| string | ```` |  | |
++------------+------------+-------------------+---------------+
+| string | ```` |  | |
++------------+------------+-------------------+---------------+
 
 
 Example of the variable definition which equals int x = 10 in c++
