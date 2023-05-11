@@ -2,7 +2,7 @@
 
 Every word that isn't a token will be treated as a comment regardless of the position within the code.
 
-`This is an adventure called the great code and the little comment
+`This is an adventure called the great code and the little comment\n
 In the realm of Variables, a legendary hero was born called x. The hero wields a mighty Sword, forged with the power of 10`
 
 # Variables
