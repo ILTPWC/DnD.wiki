@@ -22,17 +22,26 @@ To assign a value to float or integer variable directly after declaration use th
 - **String** is defined by the keyword ``sang``, ``composed``, ``whispered``, ``inscribed``, ``penned`` followed by the *value* in Quotation Marks
 - **Boolean** is defined by the keyword ``swore``, ``named``, ``invoked``, ``followed`` and the keyword ``truth`` or ``falsehood`` to assign the *value*.
 
+
 **Examples:**
 
 Data Type: **integer**
 
+
 Example: ``A legendary hero called nadja was born. nadja wields a mighty Sword, forged with the power of 10``
+
 Python: ``nadja = 10``
+
 C#: ``int nadja = 10;``
 
+
 Example: ``A hero appears called conan. The hero wields a powerful club crafted with the might of 40``
+
 Python: ``conan = 40``
+
 C#: ``int conan = 40;``
+
+
 
 | float     | ``A brave Hero emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5``              | ``legolas = 10.5`` | ``float legolas = 10.5;`` |
 | float     | ``A powerful hero came forth called philipp. The hero operates a powerful Crossbow, brewed with the force of 23.2`` | ``philipp = 23.2`` | ``float philipp = 23.2;`` |
