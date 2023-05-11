@@ -10,9 +10,11 @@ Variables
 #########
 
 Start a variable declaration with the keyword ``hero`` followed by ``called`` and the name of the Variable.
+
 - **Integer** is defined by a fantasy melee weapon as a keyword: ``sword``, ``axe``, ``club``, ``dagger`` and ``mace``. If you want to define the variable after declaration you need to add the keyword ``forged``, ``carved`` or ``crafted`` followed by a whole number.
 - **Float** is defined by a fantasy range weapon as a keyword: ``bow``, ``sling``, ``dart`` and ``crossbow`` followed by a floating point number.
 - **String** is defined by a 
+
 To assign a value to the variable directly after declaration use the keyword ``forged``, ``carved``, ``mixed``, ``brewed`` or ``crafted`` followed by the value.
 
 
