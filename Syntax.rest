@@ -24,19 +24,19 @@ To assign a value to float or integer variable directly after declaration use th
 
 **Examples:**
 
-+-----------+---------------------------------------------------------------------------------------------------------------------+--------------------+---------------------------+
-| Data Type | Example                                                                                                             | Python Equivalent  | C# Equivalent             |
-+-----------+---------------------------------------------------------------------------------------------------------------------+--------------------+---------------------------+
-| integer   | ``A legendary hero called nadja was born. nadja wields a mighty Sword, forged with the power of 10``                | ``nadja = 10``     | ``int nadja = 10;``       |
-| integer   | ``A hero appears called conan. The hero wields a powerful club crafted with the might of 40``                       | ``conan = 40``     | ``int conan = 40;``       |
+Data Type: **integer**
+
+Example: ``A legendary hero called nadja was born. nadja wields a mighty Sword, forged with the power of 10``
+Python: ``nadja = 10``
+C#: ``int nadja = 10;``
+
+Example: ``A hero appears called conan. The hero wields a powerful club crafted with the might of 40``
+Python: ``conan = 40``
+C#: ``int conan = 40;``
+
 | float     | ``A brave Hero emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5``              | ``legolas = 10.5`` | ``float legolas = 10.5;`` |
 | float     | ``A powerful hero came forth called philipp. The hero operates a powerful Crossbow, brewed with the force of 23.2`` | ``philipp = 23.2`` | ``float philipp = 23.2;`` |
-| bool      |                                                                                                                     |                    |                           
-|
-| bool      |                                                                                                                     |                    |                           |
-| string    |                                                                                                                     |                    |                           |
-| string    |                                                                                                                     |                    |                           |
-+-----------+---------------------------------------------------------------------------------------------------------------------+--------------------+---------------------------+
+
 
 
 
