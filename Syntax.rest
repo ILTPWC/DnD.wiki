@@ -12,7 +12,7 @@ Every word that isn't a token will be treated as a comment regardless of the pos
 Variables
 #########
 
-Start a variable declaration with the keyword ``hero`` followed by ``called`` and the name of the Variable.
+Start a variable declaration with the keyword ``hero``, ``mage`` ,``knight``, ``rogue``, ``druid``, ``oracle``, ``bard`` ``shaman`` or ``monk`` followed by ``called`` and the name of the Variable.
 
 - **Integer** is defined by a fantasy melee weapon as a keyword: ``sword``, ``axe``, ``club``, ``dagger`` and ``mace``. If you want to define the variable after declaration you need to add the keyword ``forged``, ``carved`` or ``crafted`` followed by a whole number.
 - **Float** is defined by a fantasy range weapon as a keyword: ``bow``, ``sling``, ``dart`` and ``crossbow`` followed by a floating point number.
@@ -44,7 +44,7 @@ C#: ``int conan = 40;``
 **Example - Float**
 
 
-DnD++: ``A brave Hero emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5``
+DnD++: ``A brave druid emerged called legolas. The hero holds a swift Bow, forged with the precision of 10.5``
 
 Python: ``legolas = 10.5`` 
 
@@ -74,3 +74,23 @@ DnD++: ``a wise druid named y invoked the Spirit of Falsehood``
 Python: ``y = False``
 
 C#: ``bool y = false;``
+
+
+
+**Example - String**
+
+
+DnD++: ``a mysterious oracle named christian whispered the secret of "that is a string"``
+
+Python: ``christian = "that is a string"`` 
+
+C#: ``string christian = "that is a string";``
+
+
+DnD++: ``a wise mage named programmer penned a tome called "Hello World, in DnD++"``
+
+Python: ``programmer = "Hello World, in DnD++"``
+
+C#: ``string programmer = "Hello World, in DnD++";``
+
+
