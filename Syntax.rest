@@ -59,3 +59,18 @@ C#: ``float philipp = 23.2;``
 
 
 
+**Example - Bool**
+
+
+DnD++: ``a noble knight named x swore allegiance to the Order of Truth``
+
+Python: ``x = True`` 
+
+C#: ``bool x= true;``
+
+
+DnD++: ``a wise druid named y invoked the Spirit of Falsehood``
+
+Python: ``y = False``
+
+C#: ``bool y = false;``
